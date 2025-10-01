@@ -1,0 +1,35 @@
+package atividade2;
+
+public class AutoMovel extends Veiculo {
+	
+	private int numeroPortas;
+	private String motor;
+	
+	public AutoMovel(String marca, String modelo, int ano, String cor, int numeroPortas, String motor) {
+		super(marca, modelo, ano, cor);
+		this.numeroPortas = numeroPortas;
+		this.motor = motor;	
+	}
+	
+	 public int getNumeroPortas() {
+	        return numeroPortas;
+	    }
+
+	    public void setNumeroPortas(int numeroPortas) {
+	        this.numeroPortas = numeroPortas;
+	    }
+
+	    public String getMotor() {
+	        return motor;
+	    }
+
+	    public void setMotor(String motor) {
+	        this.motor = motor;
+	    }
+
+	    @Override
+	    public String toString() {
+	        return super.toString() + ", Número de portas: " + numeroPortas + ", Motor: " + motor;
+	    }
+
+}
